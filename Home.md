@@ -2,7 +2,7 @@ Welcome to the CS496_FINALPROJ wiki!
 Tuesday, April 25, 2017
 11:28 AM
 
-VIDEO GAME SALES (JAVA)
+<br>VIDEO GAME SALES (JAVA)
 	1. csv reader (5/2)
 		a. save file into some kind of lists
 	2. List of opetions/catagories. User will choose
