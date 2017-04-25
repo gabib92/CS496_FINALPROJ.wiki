@@ -3,7 +3,7 @@ Tuesday, April 25, 2017
 11:28 AM
 
 <br>VIDEO GAME SALES (JAVA)
-	1. csv reader (5/2)
+	<br>1. csv reader (5/2)
 		a. save file into some kind of lists
 	2. List of opetions/catagories. User will choose
 	opetions 1 or 2 etc...
